@@ -2,6 +2,8 @@
 
 A family magazine studio for Android and the browser. Gather photographs, written memories and familiar voices into an issue you can read together or keep as a self-contained file.
 
+© 2026 dabcd13. All rights reserved. See the [copyright and reuse terms](COPYRIGHT.md).
+
 ![A family sharing an old garden photograph around the table](docs/media/cover.jpg)
 
 [Download the 12-second tour (MP4)](https://github.com/dabcd13/Sunday-Letter/raw/refs/heads/main/docs/media/tour.mp4) · Browse the family bookshelf and open the sample magazine.
