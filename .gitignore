@@ -1,0 +1,8 @@
+.family/
+.env
+.gradle/
+build/
+local.properties
+.idea/
+*.apk
+*.jks

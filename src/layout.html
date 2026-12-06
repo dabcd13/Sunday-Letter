@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf9f4"><title>Sunday Letter · Family bookshelf</title>
+  <style>/*STYLE*/</style>
+</head><body>
+<a class="skip" href="#screen" onclick="event.preventDefault();document.getElementById('screen').focus()">Skip to content</a>
+<header class="app-header">
+  <div class="mast"><span class="book-icon" aria-hidden="true"></span><b>Sunday Letter</b></div>
+  <nav class="actions" aria-label="Workspace">
+    <button class="nav-link" id="home">Bookshelf</button><button class="nav-link" id="connect">Family sync</button>
+    <button class="dark" id="new">+ New issue</button>
+  </nav>
+</header>
+<main><div class="crumb" hidden><span id="trail"></span></div><div id="screen" tabindex="-1"></div></main>
+<dialog id="modal" aria-labelledby="mt"><div class="dialoghead"><h2 id="mt"></h2><button id="close" aria-label="Close dialog">×</button></div><div id="content"></div><p id="error" role="alert"></p></dialog>
+<div role="status" id="status"></div>
+<script>/*APP*/</script></body></html>

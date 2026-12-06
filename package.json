@@ -1,0 +1,1 @@
+{"name":"sunday-letter","private":true,"version":"0.1.0","type":"module","engines":{"node":">=22"},"scripts":{"start":"node server.mjs","build":"node scripts/build.mjs","test":"node --test"}}
