@@ -2,6 +2,17 @@
 
 A family magazine studio for Android and the browser. Gather photographs, written memories and familiar voices into an issue you can read together or keep as a self-contained file.
 
+![A family sharing an old garden photograph around the table](docs/media/cover.jpg)
+
+[Download the 12-second tour (MP4)](https://github.com/dabcd13/Sunday-Letter/raw/refs/heads/main/docs/media/tour.mp4) · Browse the family bookshelf and open the sample magazine.
+
+<details>
+<summary>Preview a screen from the tour</summary>
+
+![Sample issue open in the Sunday Letter reader](docs/media/preview.jpg)
+
+</details>
+
 ![Sunday Letter bookshelf with the fictional December sample issue and its three stories](docs/bookshelf.jpg)
 
 ## Open the app
